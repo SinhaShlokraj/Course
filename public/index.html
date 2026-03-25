@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Course Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <i class="fas fa-graduation-cap"></i>
+      <span>EnrollPro</span>
+    </a>
+    <button class="navbar-toggle" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="navbar-menu" id="navbarMenu">
+      <a href="/" class="navbar-item active"><i class="fas fa-home"></i> Home</a>
+      <a href="/courses" class="navbar-item"><i class="fas fa-book"></i> Courses</a>
+      <a href="/login" class="navbar-item btn-primary"><i class="fas fa-sign-in-alt"></i> Login</a>
+      <a href="/register" class="navbar-item"><i class="fas fa-user-plus"></i> Register</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to Student Course Registration</h1>
+        <p class="hero-subtitle">Discover and enroll in courses that shape your future. Join thousands of students already learning with us.</p>
+        <div class="hero-buttons">
+          <a href="/register" class="hero-btn hero-btn-primary"><i class="fas fa-user-plus"></i> Get Started</a>
+          <a href="/courses" class="hero-btn hero-btn-secondary"><i class="fas fa-search"></i> Browse Courses</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>EnrollPro</h3>
+        <p>Your gateway to quality education. Enroll in courses and start learning today.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/courses">Browse Courses</a></li>
+          <li><a href="/login">Student Login</a></li>
+          <li><a href="/register">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="#"><i class="fas fa-envelope"></i> support@enrollpro.com</a></li>
+          <li><a href="#"><i class="fas fa-phone"></i> +1 (555) 123-4567</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 EnrollPro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="loading-overlay" id="loading">
+    <div class="spinner"></div>
+    <p class="loading-text">Loading...</p>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/app.js"></script>
+  <script>
+    function toggleMenu() {
+      document.getElementById('navbarMenu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
+

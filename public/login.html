@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - EnrollPro</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/" class="navbar-brand">
+      <i class="fas fa-graduation-cap"></i>
+      <span>EnrollPro</span>
+    </a>
+    <button class="navbar-toggle" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="navbar-menu" id="navbarMenu">
+      <a href="/" class="navbar-item"><i class="fas fa-home"></i> Home</a>
+      <a href="/courses" class="navbar-item"><i class="fas fa-book"></i> Courses</a>
+      <a href="/register" class="navbar-item btn-primary"><i class="fas fa-user-plus"></i> Register</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="form-container">
+      <form class="auth-form" id="loginForm">
+        <div class="form-header">
+          <i class="fas fa-sign-in-alt"></i>
+          <h2>Welcome Back</h2>
+          <p>Login to access your courses</p>
+        </div>
+        <div class="form-message" id="message"></div>
+        <div class="input-group">
+          <i class="fas fa-envelope"></i>
+          <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-lock"></i>
+          <input type="password" id="password" placeholder="Password" required>
+          <button type="button" class="password-toggle" onclick="togglePassword('password')">
+            <i class="fas fa-eye"></i>
+          </button>
+        </div>
+        <button type="submit" class="submit-btn">
+          <i class="fas fa-sign-in-alt"></i> Login
+        </button>
+        <div class="form-footer">
+          <p>Don't have an account? <a href="/register">Register here</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>EnrollPro</h3>
+        <p>Your gateway to quality education.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/courses">Browse Courses</a></li>
+          <li><a href="/register">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 EnrollPro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="loading-overlay" id="loading">
+    <div class="spinner"></div>
+    <p class="loading-text">Loading...</p>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/app.js"></script>
+  <script>
+    function toggleMenu() {
+      document.getElementById('navbarMenu').classList.toggle('active');
+    }
+    function togglePassword(inputId) {
+      const input = document.getElementById(inputId);
+      const icon = input.nextElementSibling.querySelector('i');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.classList.replace('fa-eye', 'fa-eye-slash');
+      } else {
+        input.type = 'password';
+        icon.classList.replace('fa-eye-slash', 'fa-eye');
+      }
+    }
+  </script>
+</body>
+</html>
+
